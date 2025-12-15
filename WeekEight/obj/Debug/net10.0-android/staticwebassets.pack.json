@@ -1,0 +1,53 @@
+{
+  "Files": [
+    {
+      "Id": "/Users/dipaktolangi/.nuget/packages/microsoft.aspnetcore.components.webview/10.0.0/staticwebassets/blazor.modules.json",
+      "PackagePath": "staticwebassets/_framework/blazor.modules.json"
+    },
+    {
+      "Id": "/Users/dipaktolangi/.nuget/packages/microsoft.aspnetcore.components.webview/10.0.0/staticwebassets/blazor.webview.js",
+      "PackagePath": "staticwebassets/_framework/blazor.webview.js"
+    },
+    {
+      "Id": "/Users/dipaktolangi/Desktop/3rd Year/Application Development/week8/WeekEight/WeekEight/obj/Debug/net10.0-android/scopedcss/bundle/WeekEight.styles.css",
+      "PackagePath": "staticwebassets/WeekEight.styles.css"
+    },
+    {
+      "Id": "/Users/dipaktolangi/Desktop/3rd Year/Application Development/week8/WeekEight/WeekEight/wwwroot/app.css",
+      "PackagePath": "staticwebassets/app.css"
+    },
+    {
+      "Id": "/Users/dipaktolangi/Desktop/3rd Year/Application Development/week8/WeekEight/WeekEight/wwwroot/index.html",
+      "PackagePath": "staticwebassets/index.html"
+    },
+    {
+      "Id": "/Users/dipaktolangi/Desktop/3rd Year/Application Development/week8/WeekEight/WeekEight/wwwroot/lib/bootstrap/dist/css/bootstrap.min.css",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.min.css"
+    },
+    {
+      "Id": "/Users/dipaktolangi/Desktop/3rd Year/Application Development/week8/WeekEight/WeekEight/wwwroot/lib/bootstrap/dist/css/bootstrap.min.css.map",
+      "PackagePath": "staticwebassets/lib/bootstrap/dist/css/bootstrap.min.css.map"
+    },
+    {
+      "Id": "obj/Debug/net10.0-android/staticwebassets/msbuild.WeekEight.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj/Debug/net10.0-android/staticwebassets/msbuild.WeekEight.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj/Debug/net10.0-android/staticwebassets/msbuild.build.WeekEight.props",
+      "PackagePath": "build\\WeekEight.props"
+    },
+    {
+      "Id": "obj/Debug/net10.0-android/staticwebassets/msbuild.buildMultiTargeting.WeekEight.props",
+      "PackagePath": "buildMultiTargeting\\WeekEight.props"
+    },
+    {
+      "Id": "obj/Debug/net10.0-android/staticwebassets/msbuild.buildTransitive.WeekEight.props",
+      "PackagePath": "buildTransitive\\WeekEight.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

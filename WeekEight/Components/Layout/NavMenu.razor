@@ -1,0 +1,38 @@
+﻿<nav class="navbar navbar-expand-lg navbar-dark bg-primary px-3">
+    <div class="container-fluid">
+        <a class="navbar-brand fs-3 fw-bold" href="/">
+            <i class="fas fa-store me-2"></i>
+            MyStore
+        </a>
+        
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        
+        <div class="collapse navbar-collapse justify-content-between" id="navbarMain">
+            <div class="navbar-nav">
+                <NavLink class="nav-link fs-5 px-3" href="/" Match="NavLinkMatch.All">
+                    <i class="fas fa-home me-2"></i> Home
+                </NavLink>
+                <NavLink class="nav-link fs-5 px-3" href="/products">
+                    <i class="fas fa-box me-2"></i> Products
+                </NavLink>
+                <NavLink class="nav-link fs-5 px-3" href="/calculator">
+                    <i class="fas fa-calculator me-2"></i> Calculator
+                </NavLink>
+                <NavLink class="nav-link fs-5 px-3" href="/foodmenu">
+                    <i class="fas fa-utensils me-2"></i> Food Menu
+                </NavLink>
+                <NavLink class="nav-link fs-5 px-3" href="/counter">
+                    <i class="fas fa-plus-circle me-2"></i> Counter
+                </NavLink>
+            </div>
+            
+            <div class="d-flex">
+                <a href="https://learn.microsoft.com/aspnet/core/" target="_blank" class="btn btn-light btn-lg">
+                    <i class="fas fa-info-circle me-2"></i> About
+                </a>
+            </div>
+        </div>
+    </div>
+</nav>

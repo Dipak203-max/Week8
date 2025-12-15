@@ -1,0 +1,1 @@
+-v --force --timestamp=none --sign - --entitlements /Users/dipaktolangi/Desktop/3rd Year/Application Development/week8/WeekEight/WeekEight/obj/Debug/net10.0-maccatalyst/maccatalyst-arm64/Entitlements.xcent /Users/dipaktolangi/Desktop/3rd Year/Application Development/week8/WeekEight/WeekEight/bin/Debug/net10.0-maccatalyst/maccatalyst-arm64/WeekEight.app
